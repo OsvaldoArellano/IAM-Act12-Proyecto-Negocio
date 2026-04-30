@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "737600023882",
+    "project_id": "papeleria-9d00d",
+    "storage_bucket": "papeleria-9d00d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:737600023882:android:439fc7b0c64c2c603c65b3",
+        "android_client_info": {
+          "package_name": "com.example.papeleria_crud"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCcI0iXNxplrGZciddFaAORr5ACqFnI1LQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
