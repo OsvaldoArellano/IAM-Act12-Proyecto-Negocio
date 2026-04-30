@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'gestion_inventario.dart';
 import 'producto_clase.dart';
+import 'package:firebase_auth/firebase_auth.dart';
 
 class ListaProductos extends StatefulWidget {
   const ListaProductos({super.key});
@@ -14,9 +15,29 @@ class _ListaProductosState extends State<ListaProductos> {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        title: const Text("Inventario La Casita", style: TextStyle(fontWeight: FontWeight.bold, color: Colors.white)),
+        title: const Text(
+          "Inventario La Casita",
+          style: TextStyle(fontWeight: FontWeight.bold, color: Colors.white),
+        ),
         backgroundColor: Colors.red[900],
         iconTheme: const IconThemeData(color: Colors.white),
+
+        actions: [
+          IconButton(
+            icon: const Icon(Icons.logout),
+            onPressed: () async {
+              await FirebaseAuth.instance.signOut();
+
+              if (context.mounted) {
+                Navigator.pushNamedAndRemoveUntil(
+                  context,
+                  '/',
+                  (route) => false,
+                );
+              }
+            },
+          )
+        ],
       ),
       body: Container(
         color: Colors.yellow[50],
