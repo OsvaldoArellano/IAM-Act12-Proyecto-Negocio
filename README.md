@@ -1,6 +1,11 @@
 # papeleria_crud
 
 # android
+<img width="357" height="757" alt="image" src="https://github.com/user-attachments/assets/3469aef9-d935-435b-bb42-5d77975df776" />
+<img width="350" height="757" alt="image" src="https://github.com/user-attachments/assets/7dc84a7f-8740-4cc8-84db-cea76dee40c7" />
+<img width="352" height="750" alt="image" src="https://github.com/user-attachments/assets/59e2f05b-0986-406a-987a-92d67fa9d397" />
+<img width="378" height="748" alt="image" src="https://github.com/user-attachments/assets/e87dca74-7fac-408d-b373-0a2117049a61" />
+<img width="385" height="770" alt="image" src="https://github.com/user-attachments/assets/8e0288fa-ccda-436e-b1ca-3464ef7f3c62" />
 
 
 # web
